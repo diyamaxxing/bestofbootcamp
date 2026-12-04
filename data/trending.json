@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T06:20:24.367Z",
+  "generated_at": "2026-12-04T07:32:44.542Z",
   "window_days": 7,
   "videos": {
-    "index-02614": 6,
+    "index-02614": 3,
     "episode-192": 2,
     "index-00560": 2,
     "episode-191": 1,
@@ -13,9 +13,9 @@
     "index-00883": 1,
     "index-01813": 1,
     "index-01814": 1,
+    "index-05867": 1,
     "mv-092": 1,
     "mv-152": 1,
-    "on-air-014": 1,
-    "on-air-643": 1
+    "on-air-014": 1
   }
 }
